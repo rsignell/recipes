@@ -13,6 +13,11 @@
 ## The Pastry
 
 ### Pie dough: 2 standard rounds (one for the base, one for the lattice top)
+* 2 c flour
+* 1 t salt
+* 3/4 c chilled crico
+* 5 T cold water
+55/45 split on weight of bottom and top crust
 
 ## Instructions
 1. Construct the Filling
