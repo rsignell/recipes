@@ -26,8 +26,8 @@ A traditional Ligurian Focaccia alla Genovese utilizing a multi-day biga pre-fer
 - Extra-virgin olive oil for pan: 30 g (2 tbsp)
 - Warm water (brine): 80 g
 - Fine sea salt (brine): 5 g
-- Extra-virgin olive oil for emulsion: 30–45 g (2–3 tbsp)
-- (optional) Fresh rosemary: 2–3 sprigs, leaves stripped, roughly chopped, and massaged with 1 tsp olive oil
+- Extra-virgin olive oil for emulsion: 45 g (3 tbsp)
+- (optional) 5g Fresh rosemary: 2–3 sprigs, leaves stripped, roughly chopped, and massaged with 1 tsp olive oil
 
 #### Instructions
 
