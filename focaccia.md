@@ -38,7 +38,7 @@ A traditional Ligurian Focaccia alla Genovese utilizing a multi-day biga pre-fer
 4. Pan proof & initial stretch: Pour 30 g (2 tbsp) of extra-virgin olive oil into your pan, coating the bottom while leaving a 1-inch zone free around the edge so the dough can more easily stretch to the corners. Transfer the dough to the pan. Cover and rest for 15 minutes to relax the gluten, then push it fully into the corners. Cover and let rise for 60–90 minutes until light and puffy.
 5. Build the brine emulsion: Set your oven rack to the bottom-third position and preheat the oven to 450°F. In a small measuring cup or bowl, add the warm water (80 g), salt (5g) and while whisking continuously (or using an immersion blender), stream in 45 g (3 tbsp) of extra-virgin olive oil until a pale, cloudy emulsion forms.
 6. Brine & dimple: Pour the emulsified brine evenly over the surface of the puffed dough. Coat your hands in olive oil and press your fingers straight down through the liquid until you touch the bottom of the pan to create deep, wide dimples across the entire surface. Optionally sprinkle with chopped fresh, oiled rosemary leaves. 
-7. Bake: Convection bake at 425°F on the bottom-third rack for 18–22 minutes until the top is deeply golden brown, the dimples remain soft and pale, and the bottom crust is crisp and sizzling in olive oil.
+7. Bake: Convection bake at 425°F (preheat to 450f) on the bottom-third rack for 18–22 minutes until the top is deeply golden brown, the dimples remain soft and pale, and the bottom crust is crisp and sizzling in olive oil.
 8. Cool: Transfer the focaccia immediately from the pan to a wire cooling rack to prevent the bottom crust from steaming and softening. Wait 10 minutes before slicing.
 
 #### Notes & Tips
