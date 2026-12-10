@@ -1,4 +1,4 @@
-# Chef Billy Parisi's Focaccia alla Genovese (modified)
+# Chef Billy Parisi's Focaccia alla Genovese (modified, v4!)
 
 A traditional Ligurian Focaccia alla Genovese utilizing a multi-day biga pre-ferment, a 50/50 blend of King Arthur Bread and All-Purpose flours at ~75% hydration, and a salted warm water-and-olive-oil emulsion (salamoia) poured into deep finger dimples before baking on a low oven rack.
 
